@@ -1,0 +1,4 @@
+uavcan.node.ID.1.0 id
+voltbro.foc.motor_command.1.0 command
+
+@sealed
